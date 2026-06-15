@@ -1,5 +1,5 @@
 ### [ob248.com](https://ob248.com/)
 - **Name:** Oliver Bryan
-- **Role:** Junior Software Developer at DTI
-- **Education:** Final Year Software Engineeering (BEng), University of Westminster (2024-2026)
-- **Experience:** 7 years, 1 year in industry as a Junior Software Developer
+- **Role:** Junior Developer at Enroly
+- **Education:** Software Engineeering (BEng)
+- **Experience:** 7 years, 1 year in industry as a Junior Developer
