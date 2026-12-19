@@ -1,5 +1,5 @@
-### [ob248.com](https://ob248.com/)
+### [oliverbryan.com](https://oliverbryan.com/)
 - **Name:** Oliver Bryan
-- **Role:** Junior Developer at Enroly
+- **Role:** Junior Developer at [enroly](https://www.enroly.com/)
 - **Education:** Software Engineering (BEng)
-- **Experience:** 7 years, 2 years in industry as a Junior Developer
+- **Experience:** 8 years, 2 years in industry as a Junior Developer
